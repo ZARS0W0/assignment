@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --wikipedia-blue: #3366cc;
+    --wikipedia-blue-hover: #2a4d8c;
+    --wikipedia-link-blue: #0645ad;
+    --wikipedia-link-blue-hover: #0b0080;
+    --wikipedia-bg: #f8f9fa;
+    --wikipedia-border: #a7d7f9;
+    --wikipedia-text: #202122;
+    --wikipedia-text-light: #54595d;
+    --wikipedia-sidebar-bg: #f8f9fa;
+    --wikipedia-sidebar-border: #a7d7f9;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--wikipedia-text);
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--wikipedia-border);
+    padding: 0.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+header h1 {
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: var(--wikipedia-text);
+    margin: 0.5rem 0;
+    font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+}
+
+.subtitle {
+    font-size: 0.875rem;
+    color: var(--wikipedia-text-light);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+/* Navigation */
+nav {
+    background-color: var(--wikipedia-bg);
+    border-bottom: 1px solid var(--wikipedia-border);
+    padding: 0.5rem 0;
+}
+
+.nav-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.nav-menu a {
+    color: var(--wikipedia-link-blue);
+    text-decoration: none;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 2px;
+    transition: background-color 0.2s;
+}
+
+.nav-menu a:hover {
+    background-color: var(--wikipedia-border);
+    text-decoration: underline;
+}
+
+/* Main Wrapper */
+.main-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    background-color: var(--wikipedia-sidebar-bg);
+    border: 1px solid var(--wikipedia-sidebar-border);
+    border-radius: 2px;
+    padding: 1rem;
+    position: sticky;
+    top: 80px;
+    flex-shrink: 0;
+}
+
+.sidebar-content h3 {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--wikipedia-text);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--wikipedia-border);
+    padding-bottom: 0.5rem;
+}
+
+.sidebar-menu {
+    list-style: none;
+}
+
+.sidebar-menu li {
+    margin-bottom: 0.25rem;
+}
+
+.sidebar-menu a {
+    color: var(--wikipedia-link-blue);
+    text-decoration: none;
+    font-size: 0.875rem;
+    display: block;
+    padding: 0.25rem 0;
+}
+
+.sidebar-menu a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+    min-width: 0;
+    background-color: #ffffff;
+}
+
+.sport-section {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--wikipedia-border);
+}
+
+.sport-section:last-child {
+    border-bottom: none;
+}
+
+.sport-section h2 {
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: var(--wikipedia-text);
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid var(--wikipedia-border);
+    font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+}
+
+.sport-section h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--wikipedia-text);
+    margin: 1.5rem 0 1rem 0;
+    font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+}
+
+.intro {
+    background-color: var(--wikipedia-bg);
+    padding: 1rem;
+    border: 1px solid var(--wikipedia-border);
+    border-radius: 2px;
+    margin: 1rem 0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+}
+
+.infographic {
+    background-color: var(--wikipedia-bg);
+    padding: 1rem;
+    border: 1px solid var(--wikipedia-border);
+    border-radius: 2px;
+    margin: 1rem 0;
+}
+
+.infographic h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+}
+
+.infographic ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.infographic li {
+    padding: 0.25rem 0;
+    padding-left: 1.25rem;
+    position: relative;
+    font-size: 0.9375rem;
+}
+
+.infographic li:before {
+    content: "•";
+    color: var(--wikipedia-link-blue);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Athletes Grid */
+.athletes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.athlete-card {
+    background: #ffffff;
+    border: 1px solid var(--wikipedia-border);
+    border-radius: 2px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.athlete-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.athlete-image {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    background-color: var(--wikipedia-bg);
+    border-bottom: 1px solid var(--wikipedia-border);
+}
+
+.athlete-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.athlete-info {
+    padding: 1rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.athlete-info h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--wikipedia-text);
+    margin-bottom: 0.5rem;
+    font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+}
+
+.athlete-info p {
+    color: var(--wikipedia-text-light);
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+    font-size: 0.9375rem;
+}
+
+.athlete-info p:last-child {
+    margin-bottom: 0;
+}
+
+.quote {
+    font-style: italic;
+    color: var(--wikipedia-text-light);
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--wikipedia-border);
+    font-size: 0.875rem;
+}
+
+.conclusion {
+    background-color: var(--wikipedia-bg);
+    padding: 1rem;
+    border: 1px solid var(--wikipedia-border);
+    border-radius: 2px;
+    margin-top: 1.5rem;
+    line-height: 1.6;
+    font-size: 0.9375rem;
+}
+
+.conclusion p {
+    margin-bottom: 0.75rem;
+}
+
+.conclusion p:last-child {
+    margin-bottom: 0;
+}
+
+.conclusion strong {
+    color: var(--wikipedia-text);
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background-color: var(--wikipedia-bg);
+    border-top: 1px solid var(--wikipedia-border);
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+footer p {
+    color: var(--wikipedia-text-light);
+    font-size: 0.875rem;
+}
+
+/* Links */
+a {
+    color: var(--wikipedia-link-blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .main-wrapper {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        position: static;
+        margin-bottom: 1rem;
+    }
+
+    .athletes-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .subtitle {
+        font-size: 0.8125rem;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .athletes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sport-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .sport-section h3 {
+        font-size: 1.125rem;
+    }
+
+    .main-wrapper {
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-content,
+    .nav-content,
+    .footer-content {
+        padding: 0 0.75rem;
+    }
+
+    header {
+        padding: 0.25rem 0;
+    }
+
+    .athlete-image {
+        height: 280px;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selection Color */
+::selection {
+    background-color: var(--wikipedia-border);
+    color: var(--wikipedia-text);
+}
+
+/* Wikipedia-style typography */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+}
+
+/* Table of contents style for sidebar */
+.sidebar-menu {
+    font-size: 0.875rem;
+}
